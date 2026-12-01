@@ -12,10 +12,13 @@
 <link rel="canonical" href="https://capitulo82chile.cl/">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","name":"Capítulo 82 Chile — International Association of Arson Investigators","alternateName":"IAAI Capítulo 82 Chile","foundingDate":"2020-04-22","url":"https://capitulo82chile.cl/","email":"presidente@capitulo82chile.cl","parentOrganization":{"@type":"Organization","name":"International Association of Arson Investigators","url":"https://www.firearson.com/"}}</script>
 <link rel="icon" type="image/png" href="img/emblema-cap82-96.png">
-<link rel="preload" as="image" href="img/emblema-cap82-320.png">
+<link rel="preload" as="image" href="img/emblema-cap82-320.webp" imagesrcset="img/emblema-cap82-160.webp 160w, img/emblema-cap82-256.webp 256w, img/emblema-cap82-320.webp 320w" imagesizes="(max-width:388px) 132px, (max-width:617px) 34vw, 210px" type="image/webp">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@500;600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<!-- fuentes sin bloquear el primer render: el intercambio (display=swap) ocurre bajo la pantalla de carga -->
+<link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Manrope:wght@500;600;700;800&amp;family=Inter:wght@400;500;600&amp;display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@500;600;700;800&amp;family=Inter:wght@400;500;600&amp;display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@500;600;700;800&amp;family=Inter:wght@400;500;600&amp;display=swap"></noscript>
 <style>
 /* VOICE  institucional y cinematográfico: sobrio, documental, con una sola chispa de fuego
    IDEA   el expediente de una escena: de la noche del incendio a la fotografía que entra al archivo
@@ -119,7 +122,7 @@ footer .mark img{width:44px;height:44px}
 .rail button[aria-current=step]::after{background:var(--ember);border-color:var(--ember)}
 .disc{position:absolute;left:max(5vw,20px);bottom:18px;font-size:13px;color:var(--ash2);margin:0;max-width:30em}
 .skipstory{position:absolute;right:max(3vw,16px);bottom:12px;font-size:14px;color:var(--ash2);padding:10px 0}
-.bar{position:absolute;left:0;bottom:0;height:3px;background:var(--ember);width:0}
+.bar{position:absolute;left:0;bottom:0;height:3px;background:var(--ember);width:100%;transform:scaleX(0);transform-origin:0 50%}
 .fl{transform-box:fill-box;transform-origin:50% 100%;animation:flick 1.1s ease-in-out infinite alternate}
 @keyframes flick{0%{transform:scale(1,1) skewX(0)}45%{transform:scale(.9,1.14) skewX(4deg)}100%{transform:scale(1.06,.88) skewX(-4deg)}}
 .paused .fl,.paused .hint::after{animation-play-state:paused}
@@ -193,13 +196,13 @@ footer .mark img{width:44px;height:44px}
 .eras{display:flex;gap:8px;overflow-x:auto;scrollbar-width:none;margin:0 0 clamp(36px,5vw,64px);padding-bottom:2px;position:sticky;top:64px;z-index:5;background:var(--paper2);padding-block:10px;margin-inline:calc(-1*max(5vw,20px));padding-inline:max(5vw,20px)}
 .eras::-webkit-scrollbar{display:none}
 .eras a{flex:none;display:flex;align-items:center;gap:8px;text-decoration:none;font-size:14px;font-weight:500;color:#45474c;border:1px solid #c4bcaf;padding:9px 14px;min-height:40px;transition:background .3s,color .3s,border-color .3s}
-.eras a span{color:#8a8c90;font-variant-numeric:tabular-nums}
+.eras a span{color:#5f6166;font-variant-numeric:tabular-nums}
 .eras a[aria-current=true]{background:var(--ink);border-color:var(--ink);color:var(--paper)}
 .eras a[aria-current=true] span{color:var(--ember2)}
 .era{scroll-margin-top:130px;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2.4fr);gap:clamp(24px,4vw,64px);padding-bottom:clamp(36px,5vw,64px)}
 .era+.era{padding-top:clamp(36px,5vw,64px);border-top:1px solid #cfc7ba}
 .eh{align-self:start;position:sticky;top:140px}
-.eh .er{display:block;font-size:14px;font-weight:600;color:#c0400f;font-variant-numeric:tabular-nums;margin-bottom:8px}
+.eh .er{display:block;font-size:14px;font-weight:600;color:#ad3a0d;font-variant-numeric:tabular-nums;margin-bottom:8px}
 .eh h3{font-size:clamp(26px,2.6vw,36px);letter-spacing:-.03em;margin:0 0 10px}
 .eh p{font-size:15px;color:#5a5c61;margin:0;text-align:left}
 .steps{list-style:none;margin:0;padding:0 0 0 30px;position:relative;--p:0}
@@ -417,11 +420,11 @@ footer p{font-size:13px;margin:.4em 0}
 </style>
 </head>
 <body>
-<div class="loader" id="loader" aria-hidden="true"><img src="img/emblema-cap82-320.png" alt="" width="200" height="200"><span class="lbar"><i></i></span></div>
+<div class="loader" id="loader" aria-hidden="true"><img src="img/emblema-cap82-320.webp" srcset="img/emblema-cap82-160.webp 160w, img/emblema-cap82-256.webp 256w, img/emblema-cap82-320.webp 320w" sizes="(max-width:388px) 132px, (max-width:617px) 34vw, 210px" alt="" width="200" height="200" fetchpriority="high"><span class="lbar"><i></i></span></div>
 <a class="skip" href="#nosotros" data-i="skip">Saltar al contenido</a>
 
 <header class="nav" id="nav">
-  <a class="mark" href="#inicio" aria-label="IAAI Capítulo 82 Chile, ir al inicio"><img src="img/emblema-cap82-96.png" alt="" width="36" height="36"><span class="mt" data-i="brand"><small>IAAI</small>Capítulo 82 Chile</span></a>
+  <a class="mark" href="#inicio" aria-label="IAAI Capítulo 82 Chile, ir al inicio"><img src="img/emblema-cap82-96.webp" srcset="img/emblema-cap82-48.webp 48w, img/emblema-cap82-96.webp 96w" sizes="36px" alt="" width="36" height="36"><span class="mt" data-i="brand"><small>IAAI</small> Capítulo 82 Chile</span></a>
   <div class="lang" role="group" aria-label="Idioma / Language"><button type="button" data-l="es" aria-pressed="true">ES</button><button type="button" data-l="en" aria-pressed="false">EN</button></div>
   <button class="menu" id="menuBtn" aria-expanded="false" aria-controls="links" data-i="menu">Menú</button>
   <ul class="links" id="links">
@@ -709,7 +712,7 @@ footer p{font-size:13px;margin:.4em 0}
 <footer>
   <div class="foot">
     <div>
-      <a class="mark" href="#inicio"><img src="img/emblema-cap82-96.png" alt="" width="44" height="44" loading="lazy"><span class="mt" data-i="brand"><small>IAAI</small>Capítulo 82 Chile</span></a>
+      <a class="mark" href="#inicio"><img src="img/emblema-cap82-96.webp" srcset="img/emblema-cap82-48.webp 48w, img/emblema-cap82-96.webp 96w" sizes="44px" alt="" width="44" height="44" loading="lazy" decoding="async"><span class="mt" data-i="brand"><small>IAAI</small> Capítulo 82 Chile</span></a>
       <p data-i="ft1">Capítulo 82 Chile de la International Association of Arson Investigators.</p>
       <p data-i="ft2">© 2026 Capítulo 82 Chile · IAAI</p>
       <p class="credit" data-i="ft3">Sitio creado por <a href="https://www.linkedin.com/in/salbornozdiaz/" target="_blank" rel="noopener">Sebastián Albornoz Díaz</a></p>
@@ -806,8 +809,8 @@ void main(){
   /* cielo */
   float sy=clamp(p.y/1.7,0.,1.);
   vec3 col=mix(mix(nightHor,nightTop,sqrt(sy)),mix(dawnHor,dawnTop,pow(sy,.6)),d);
-  float cl=fbm(vec2(p.x*.8-t*.012,p.y*3.4+2.));
-  col=mix(col,col*.84+vec3(.05,.05,.055),d*smoothstep(.45,.78,cl)*.9);
+  if(d>0.){float cl=fbm(vec2(p.x*.8-t*.012,p.y*3.4+2.));
+  col=mix(col,col*.84+vec3(.05,.05,.055),d*smoothstep(.45,.78,cl)*.9);}
   vec2 sg=floor(p*95.);
   col+=step(.9965,hash(sg))*(1.-d)*smoothstep(.5,1.1,p.y)*(.25+.5*hash(sg+3.))*(1.-f*.6);
   vec2 hc=vec2(.12,.55);
@@ -817,11 +820,14 @@ void main(){
 
   float bgBlur=mix(1.4,5.,uFocus);
   /* colinas lejanas */
+  if(p.y<.24+px*bgBlur){
   float xf=p.x-uCam.x*.72;
   float rid=.06+fbm(vec2(xf*1.2,2.))*.17;
   vec3 haze=mix(vec3(.012,.011,.014)+vec3(.12,.04,.01)*glw*f,mix(dawnHor,dawnTop,.3)*.8,d);
   col=mix(col,haze,cov(p.y-rid,px*bgBlur*1.6));
+  }
   /* arboleda */
+  if(p.y<.34+px*bgBlur){
   float xt=p.x-uCam.x*.42;
   float tr=-.02+fbm3(vec2(xt*1.4,5.))*.12;
   float cx0=floor(xt*7.);
@@ -836,8 +842,9 @@ void main(){
   vec3 treeC=mix(vec3(.005,.005,.007),vec3(.17,.18,.18)*(.75+.35*fbm3(p*18.)),d);
   treeC+=vec3(.4,.12,.03)*glw*fireL*.55;
   col=mix(col,treeC,cov(p.y-tr,px*bgBlur));
+  }
   vec3 fogC=mix(dawnHor,dawnTop,.35)*.95;
-  col=mix(col,fogC,d*.38*smoothstep(.3,.0,p.y)*(.55+.45*fbm3(vec2(p.x*1.6-t*.02,p.y*7.))));
+  if(d>0.&&p.y<.3)col=mix(col,fogC,d*.38*smoothstep(.3,.0,p.y)*(.55+.45*fbm3(vec2(p.x*1.6-t*.02,p.y*7.))));
 
   /* poste y cables */
   float pole=min(box(p,vec2(.92,.48),vec2(.008,.48)),box(p,vec2(.92,.9),vec2(.085,.006)));
@@ -934,13 +941,16 @@ void main(){
     fas=min(fas,sgm(p,vec2(-.005,.398),vec2(.648,.377),.008));
     vec3 fasA=mix(vec3(.74,.72,.68),vec3(.04),clamp(sootA+.25,0.,1.)*.85);
     col=mix(col,fasA*(amb*.95+fireLight+flashL*.4),cov(fas,px));
+    if(smold>0.){
     float emb=smoothstep(.7,.86,fbm(p*vec2(30.,22.)+vec2(0.,t*.04)))*(.6+.4*sin(t*1.4+p.x*37.+p.y*21.));
     float chm=exp(-max(dWin,0.)*30.)*step(0.,dWin)*cov(min(dF,dS),px)*.6+smoothstep(.12,0.,dH)*cov(dR,px);
     col+=vec3(1.,.24,.04)*emb*chm*smold*.8;
+    }
     /* vanos */
-    float wn=fbm(vec2(p.x*22.,p.y*13.-t*3.2));
     float wtrim=min(min(min(w1,w2),min(w3,w4)),at)-.009;
     col=mix(col,mix(vec3(.8,.78,.74),vec3(.035),clamp(sootA*1.2,0.,1.)*.92)*(amb*.7+fireLight+flashL*.5),cov(wtrim,px));
+    if(min(dWin,dr)<px){
+    float wn=fbm(vec2(p.x*22.,p.y*13.-t*3.2));
     float wy=fract((p.y-.145)/.15);
     vec3 inD=vec3(.01,.009,.008)+vec3(.05,.048,.046)*d*(smoothstep(.2,.9,wy)*.4+smoothstep(.4,.8,wn)*.5);
     float shard=step(.82,noise(p*vec2(160.,90.)))*smoothstep(-.012,0.,dWin)*step(dWin,0.);
@@ -962,6 +972,7 @@ void main(){
     vec3 dcl=inD*.8;
     if(dr<px*2.&&kD>.01)dcl=mix(dcl,room(p,vec2(-.335,.12),vec2(.045,.12),kD,t,16.),smoothstep(0.,.2,kD));
     col=mix(col,dcl,cov(dr,px));
+    }
     float mull=min(max(abs(p.x+.5)-.004,w1),max(abs(p.x+.17)-.004,w2));
     mull=min(mull,max(abs(p.y-.235)-.004,min(w1,w2)));
     mull=min(mull,max(abs(p.x-.13)-.0035,w3));
@@ -1025,7 +1036,7 @@ void main(){
     }
   }
   /* neblina baja */
-  col=mix(col,fogC,d*.3*smoothstep(.1,-.01,p.y)*smoothstep(-.45,-.02,p.y)*(.4+.6*fbm3(vec2(p.x*2.2-t*.03,p.y*14.))));
+  if(d>0.&&p.y<.1&&p.y>-.45)col=mix(col,fogC,d*.3*smoothstep(.1,-.01,p.y)*smoothstep(-.45,-.02,p.y)*(.4+.6*fbm3(vec2(p.x*2.2-t*.03,p.y*14.))));
 
   /* cinta perimetral */
   {
@@ -1149,10 +1160,12 @@ void main(){
   }
 
   /* primer plano desenfocado */
+  if(uv.y<.18){
   float fx=uv.x*asp*2.6+uCam.x*3.;
   float gh=.035+.065*fbm3(vec2(fx*1.8,1.))+.05*pow(noise(vec2(fx*12.,3.)),3.);
   float fg=1.-smoothstep(gh-.025,gh+.025,uv.y);
   col=mix(col,vec3(.006,.007,.006)+vec3(.05,.05,.045)*d+vec3(.08,.025,.005)*fireL,fg*.96);
+  }
 
   /* posproducción */
   col+=vec3(.22,.06,.012)*glw*fireL*.45;
@@ -1267,7 +1280,7 @@ const CONTENT = {
 /* ============ idiomas (ES predeterminado / EN) ============
    Textos fijos: atributo data-i en el HTML + diccionario I18N_STATIC.
    Contenido: CONTENT (español) + CONTENT_EN (solo los campos traducidos, mismo orden). */
-const I18N_STATIC = {"skip": "Skip to content", "brand": "<small>IAAI</small>Chapter 82 Chile", "menu": "Menu", "n0": "About", "n1": "History", "n2": "Training", "n3": "Conferences", "n4": "Board", "n5": "Community", "vf": "Scene photograph", "plabel": "Scene record", "h1": "Where the fire ends, the investigation begins.", "c1p": "Fire origin and cause investigators in Chile, part of the International Association of Arson Investigators.", "hint": "Scroll to follow the scene", "c2k": "After the fire", "c2h": "At dawn, the structure begins to speak.", "c2p": "When the smoke clears, the damage patterns remain. That is where an origin and cause investigation begins.", "c3k": "The investigation", "c3h": "Observe, document, preserve.", "c3p": "The investigator walks the scene with scientific method: securing the area, photographing, recording and preserving the evidence.", "c4k": "Knowledge", "c4h": "Every scene becomes learning.", "c4p": "What is documented feeds the training, conferences and archive of a professional community.", "r0": "The fire", "r1": "After the fire", "r2": "The investigation", "r3": "Knowledge", "skips": "Skip the sequence", "tnos": "Fire investigators in Chile, united by one method.", "nos1": "Chapter 82 Chile is the Chilean chapter of the International Association of Arson Investigators (IAAI), the international professional association of fire investigators.", "nos2": "Its purpose is to bring Chile's fire investigators together, support one another and provide training, both internally and through its Training Committee.", "nos3": "The IAAI was formed in 1949 and formally incorporated in Kentucky (United States) in 1951. Today it brings together more than 11,000 professionals and more than 75 chapters worldwide. Chile appears in its official directory as chapter number 82.", "nos4": "Sources: chapter institutional history (2026) · <a href=\"https://www.firearson.com/about/mission-history/\">IAAI, mission &amp; history</a> · <a href=\"https://www.firearson.com/about/chapters/\">chapter directory</a>", "mis": "Mission", "misq": "IAAI Chapter 82 Chile will actively support fire, arson and explosion investigation professionals through leadership in education, training, professional development, certification, networking, advocacy and the provision of resources.", "vis": "Vision", "visq": "To become a national and international reference in fire origin and cause investigation.", "kb0": "Year founded", "kd0": "On April 22, with 12 founding members.", "kb1": "National conferences", "kd1": "Concepción, La Serena, Punta Arenas, Cuncumén and Villa Alemana.", "kb2": "Chapter members", "kd2": "Five of them are life members.", "this": "Our history", "pres": "Chapter presidents", "fund": "Founding board", "fsub": "April 22, 2020 · 12 founding members", "tfor": "Training and certifications", "forl": "Training that connects an international community: IAAI credentials and the activities the chapter organizes in Chile.", "cert": "IAAI international certifications", "certn": "Credentials administered by IAAI International; Chapter 82 does not grant them. The IAAI also offers specialized endorsements for vehicle and marine fires. Current requirements at <a href=\"https://www.firearson.com/\">firearson.com</a>.", "act": "Chapter activities", "actn": "Activities organized by Chapter 82 Chile.", "tcon": "Conferences and activities", "conl": "Gatherings where the community shares cases, methods and advances in fire investigation.", "fotos": "Photographs: Chapter 82 Chile archive.", "tjun": "Board of Directors", "junl": "Investigators with experience across different cities in Chile.", "tcom": "Community and contact", "big": "Do you investigate fires? Join Chapter 82.", "jl": "Membership is open to those who fit one of these profiles:", "rq0": "Fire investigators, at any stage of the investigation.", "rq1": "Professionals or trades directly related to fire investigation.", "jn": "To join, write to <a href=\"mailto:presidente@capitulo82chile.cl\">presidente@capitulo82chile.cl</a> and we will guide you through the process.", "iaai": "IAAI International", "l0": "firearson.com<small>Official IAAI website</small>", "l1": "IAAI chapters<small>More than 75 worldwide</small>", "l2": "CFITrainer.Net<small>IAAI online training</small>", "intg": "Chapter members", "wml": "Webmail or email access<small>Institutional email @capitulo82chile.cl</small>", "ft1": "Chapter 82 Chile of the International Association of Arson Investigators.", "ft2": "© 2026 Chapter 82 Chile · IAAI", "ft3": "Website by <a href=\"https://www.linkedin.com/in/salbornozdiaz/\" target=\"_blank\" rel=\"noopener\">Sebastián Albornoz Díaz</a>"};
+const I18N_STATIC = {"skip": "Skip to content", "brand": "<small>IAAI</small> Chapter 82 Chile", "menu": "Menu", "n0": "About", "n1": "History", "n2": "Training", "n3": "Conferences", "n4": "Board", "n5": "Community", "vf": "Scene photograph", "plabel": "Scene record", "h1": "Where the fire ends, the investigation begins.", "c1p": "Fire origin and cause investigators in Chile, part of the International Association of Arson Investigators.", "hint": "Scroll to follow the scene", "c2k": "After the fire", "c2h": "At dawn, the structure begins to speak.", "c2p": "When the smoke clears, the damage patterns remain. That is where an origin and cause investigation begins.", "c3k": "The investigation", "c3h": "Observe, document, preserve.", "c3p": "The investigator walks the scene with scientific method: securing the area, photographing, recording and preserving the evidence.", "c4k": "Knowledge", "c4h": "Every scene becomes learning.", "c4p": "What is documented feeds the training, conferences and archive of a professional community.", "r0": "The fire", "r1": "After the fire", "r2": "The investigation", "r3": "Knowledge", "skips": "Skip the sequence", "tnos": "Fire investigators in Chile, united by one method.", "nos1": "Chapter 82 Chile is the Chilean chapter of the International Association of Arson Investigators (IAAI), the international professional association of fire investigators.", "nos2": "Its purpose is to bring Chile's fire investigators together, support one another and provide training, both internally and through its Training Committee.", "nos3": "The IAAI was formed in 1949 and formally incorporated in Kentucky (United States) in 1951. Today it brings together more than 11,000 professionals and more than 75 chapters worldwide. Chile appears in its official directory as chapter number 82.", "nos4": "Sources: chapter institutional history (2026) · <a href=\"https://www.firearson.com/about/mission-history/\">IAAI, mission &amp; history</a> · <a href=\"https://www.firearson.com/about/chapters/\">chapter directory</a>", "mis": "Mission", "misq": "IAAI Chapter 82 Chile will actively support fire, arson and explosion investigation professionals through leadership in education, training, professional development, certification, networking, advocacy and the provision of resources.", "vis": "Vision", "visq": "To become a national and international reference in fire origin and cause investigation.", "kb0": "Year founded", "kd0": "On April 22, with 12 founding members.", "kb1": "National conferences", "kd1": "Concepción, La Serena, Punta Arenas, Cuncumén and Villa Alemana.", "kb2": "Chapter members", "kd2": "Five of them are life members.", "this": "Our history", "pres": "Chapter presidents", "fund": "Founding board", "fsub": "April 22, 2020 · 12 founding members", "tfor": "Training and certifications", "forl": "Training that connects an international community: IAAI credentials and the activities the chapter organizes in Chile.", "cert": "IAAI international certifications", "certn": "Credentials administered by IAAI International; Chapter 82 does not grant them. The IAAI also offers specialized endorsements for vehicle and marine fires. Current requirements at <a href=\"https://www.firearson.com/\">firearson.com</a>.", "act": "Chapter activities", "actn": "Activities organized by Chapter 82 Chile.", "tcon": "Conferences and activities", "conl": "Gatherings where the community shares cases, methods and advances in fire investigation.", "fotos": "Photographs: Chapter 82 Chile archive.", "tjun": "Board of Directors", "junl": "Investigators with experience across different cities in Chile.", "tcom": "Community and contact", "big": "Do you investigate fires? Join Chapter 82.", "jl": "Membership is open to those who fit one of these profiles:", "rq0": "Fire investigators, at any stage of the investigation.", "rq1": "Professionals or trades directly related to fire investigation.", "jn": "To join, write to <a href=\"mailto:presidente@capitulo82chile.cl\">presidente@capitulo82chile.cl</a> and we will guide you through the process.", "iaai": "IAAI International", "l0": "firearson.com<small>Official IAAI website</small>", "l1": "IAAI chapters<small>More than 75 worldwide</small>", "l2": "CFITrainer.Net<small>IAAI online training</small>", "intg": "Chapter members", "wml": "Webmail or email access<small>Institutional email @capitulo82chile.cl</small>", "ft1": "Chapter 82 Chile of the International Association of Arson Investigators.", "ft2": "© 2026 Chapter 82 Chile · IAAI", "ft3": "Website by <a href=\"https://www.linkedin.com/in/salbornozdiaz/\" target=\"_blank\" rel=\"noopener\">Sebastián Albornoz Díaz</a>"};
 const CONTENT_EN = {"eras": [{"t": "Origins", "d": "The IAAI and the first Spanish-speaking chapter."}, {"t": "Formation", "d": "From a proposal to the founding of the Chilean chapter."}, {"t": "Recognition", "d": "The IAAI accepts and accredits Chapter 82."}, {"y": "2022–today", "t": "Growth", "d": "Annual conferences and a growing community."}], "timeline": [{"t": "The IAAI is founded", "d": "In late 1949, president George Parker filed the application for incorporation. The IAAI received its charter on December 4, 1951, in Louisville, Kentucky, as a non-profit organization."}, {"yr": "May 2015", "t": "Hispanic-American Chapter 79", "d": "Following a 2014 application by Latin American investigators, Chapter 79 was founded in Chicago with 41 members from ten countries. IAAI president Peter Mansi encouraged each country to form its own chapter, and the idea of a Chilean chapter was born. Genoveva Marchant, Juan Segura and Cristian Chereau represented Chile.", "cap": "Peter Mansi, IAAI president, in Chicago, 2015."}, {"t": "The proposal", "d": "Genoveva Marchant Morales, head of the Fire Investigation Department of the Quintero Fire Department, proposed forming a Chilean chapter. Chile then had nine members in Chapter 79, so the group decided to recruit more investigators first."}, {"yr": "September 2018", "t": "Outreach", "d": "The search begins for investigators interested in creating the chapter."}, {"yr": "July 2019", "t": "Provisional board and bylaws", "d": "With 28 Chileans already in Chapter 79, a provisional board is elected: Cristian Chereau, president; Leonardo Mello, vice president; and Sebastián Sierra, secretary. The bylaws are drafted, reviewed by a committee and approved by the general assembly."}, {"yr": "April 22, 2020", "t": "The chapter is founded", "d": "In March the group decides to formally found the chapter. On April 22, its 12 members elect the founding board, chaired by Cristian Chereau."}, {"yr": "October 2021", "t": "Chapter 82", "d": "After an application process that began in 2020, the IAAI accepts the Chilean chapter and assigns it number 82."}, {"yr": "December 5, 2021", "t": "General Assembly", "d": "A hybrid assembly held at the Municipality of Vitacura, with limited attendance due to the pandemic.", "cap": "General Assembly, Vitacura, 2021."}, {"t": "Accreditation in Jacksonville", "d": "The IAAI officially accredits the chapter during its conference in Jacksonville, United States. Attending: Leonardo Mello, president; Cristian Chereau, Carlos Molina, Sebastián Sierra and Ricardo Soto.", "cap": "Chapter 82 accreditation ceremony."}, {"t": "National conferences", "d": "Every year, the chapter brings together investigators from across the country in a different region."}, {"yr": "September 2026", "t": "New presidency", "d": "Genoveva Marchant Morales takes office as chapter president for the 2026–2027 term."}, {"yr": "Today", "t": "68 members", "d": "Just over six years after its founding, the chapter has 68 members, five of them life members."}], "certs": [{"d": "The IAAI's certified fire investigator credential. It requires an extensive, documented training process and passing an exam."}, {"d": "Fire investigation technician credential, with its own training requirements and exam."}, {"d": "Evidence collection technician: combines experience, training and a practical evaluation."}, {"d": "Certified instructor in fire investigation: requires field experience, training, teaching experience and an exam."}, {"name": "CFITrainer.Net® · online training", "d": "Online training platform associated with the IAAI. It complements investigators' training; it is not a certification."}], "chapter": [{"t": "National conferences", "d": "An annual gathering in a different region of the country, with national and international speakers."}, {"t": "Training", "d": "Internal training and courses organized by the chapter's Training Committee."}, {"t": "Professional network", "d": "Bringing Chile's fire investigators together to support one another."}, {"t": "Access to the IAAI", "d": "Those who join the international organization gain access to CFITrainer online training and can become IAAI certified."}], "events": [{"when": "November 2022 · First conferences", "t": "1st Fire Investigation Training Conference", "d": "Organized by Chapter 82 Chile and sponsored by the Concepción, Talcahuano and Hualpén Fire Departments, the Schools of Medicine and Chemical Sciences of the University of Concepción, and the Electromechanical Department of INACAP Concepción.", "topics": ["Criminal analysis", "Toxicity of combustion products", "Sample collection and accelerant analysis", "Standardization and accreditation of investigators"], "alt": "Attendees at the chapter's first conferences in Concepción, 2022"}, {"when": "November 2023", "t": "Second conferences", "alt": "Attendees at the second conferences in La Serena, 2023"}, {"when": "November 2024", "t": "Third conferences", "alt": "Panel at the third conferences in Punta Arenas, 2024"}, {"when": "November 2025", "t": "Fourth conferences", "alt": "Working session at the fourth conferences in Cuncumén, 2025"}, {"when": "2026", "t": "Fifth conferences", "alt": "Attendees at the fifth conferences in Villa Alemana, 2026"}], "extra": [{"cap": "Gala dinner, fifth conferences, Villa Alemana 2026."}, {"cap": "General Assembly, fifth conferences, Villa Alemana 2026."}], "board": [{"r": "President"}, {"r": "First Vice President"}, {"r": "Second Vice President"}, {"r": "Past President"}, {"r": "Treasurer"}, {"r": "Director"}, {"r": "Director"}, {"r": "Director"}, {"r": "Director"}, {"r": "Director"}, {"n": "Secretary", "r": "Position currently vacant"}], "presidents": [{"note": "From the founding, for three months"}, {}, {}, {}, {}, {}, {"note": "Until June 2026"}, {"note": "Since September 2026"}]};
 const UI = {
   es:{srcTl:"Fuente: historia institucional del capítulo (2026).",see:"Ver en el sitio de la IAAI",src:"Fuente:",photo:"Fotografía: archivo del capítulo",portrait:"Retrato de",presTerm:"Preside el Capítulo 82 Chile desde septiembre de 2026.",g1:"Mesa directiva",g2:"Directores",g3:"Comité de Ética",roles:{},
@@ -1315,21 +1328,31 @@ function renderTimeline(){
     + `<p class="src" style="margin-top:28px">${U("srcTl")}</p>`;
   $("#eras").innerHTML = C.eras.map(e => `<a href="#era-${esc(e.id)}"><span>${esc(e.y)}</span>${esc(e.t)}</a>`).join("");
 }
-function tlProgress(){
-  const mark = innerHeight*.62;
-  document.querySelectorAll("#tl .steps").forEach(ol => {
+/* lectura de medidas (sin escrituras); force=false omite el cálculo si la línea de tiempo está lejos del viewport */
+function readTl(force){
+  const tlEl = $("#tl"); if(!tlEl) return null;
+  const vh = innerHeight;
+  if(!force && !isStatic){ const r = tlEl.getBoundingClientRect(); if(r.bottom < -vh || r.top > vh*2) return null; }
+  const mark = vh*.62, ols = [];
+  tlEl.querySelectorAll(".steps").forEach(ol => {
     const r = ol.getBoundingClientRect();
-    ol.style.setProperty("--p", isStatic ? 1 : clamp((mark - r.top)/Math.max(1, r.height), 0, 1));
-    ol.querySelectorAll(".st").forEach(st => st.classList.toggle("on", isStatic || st.getBoundingClientRect().top + 12 < mark));
+    ols.push([ol, isStatic ? 1 : clamp((mark - r.top)/Math.max(1, r.height), 0, 1), [...ol.querySelectorAll(".st")].map(st => [st, isStatic || st.getBoundingClientRect().top + 12 < mark])]);
   });
   let cur = null;
-  document.querySelectorAll("#tl .era").forEach(e => { if(e.getBoundingClientRect().top < innerHeight*.45) cur = e.id; });
+  tlEl.querySelectorAll(".era").forEach(e => { if(e.getBoundingClientRect().top < vh*.45) cur = e.id; });
+  return {ols, cur};
+}
+function writeTl(o){
+  o.ols.forEach(([ol, p, sts]) => { ol.style.setProperty("--p", p); sts.forEach(([st, on]) => st.classList.toggle("on", on)); });
   document.querySelectorAll("#eras a").forEach(a => {
-    const on = a.getAttribute("href") === "#"+cur; a.setAttribute("aria-current", on);
-    if(on && a.dataset.on !== "1"){ a.parentNode.scrollTo({left: a.offsetLeft - 20, behavior:"smooth"}); }
+    const on = a.getAttribute("href") === "#"+o.cur;
+    if(a.dataset.on === (on ? "1" : "0")) return;
+    a.setAttribute("aria-current", on);
+    if(on){ a.parentNode.scrollTo({left: a.offsetLeft - 20, behavior:"smooth"}); }
     a.dataset.on = on ? "1" : "0";
   });
 }
+function tlProgress(){ const o = readTl(true); if(o) writeTl(o); }
 
 function renderCerts(){
   const C = D(), acc = $("#acc");
@@ -1400,90 +1423,167 @@ document.querySelectorAll(".lang button").forEach(b => b.addEventListener("click
 
 /* ============ escena: render cinematográfico (WebGL) ============
    La escena se pinta cuadro a cuadro en un fragment shader (scene.frag, incrustado en #fsrc).
+   Rendimiento:
+   - El motor (sceneEngine) corre en un Web Worker con OffscreenCanvas cuando el navegador lo permite:
+     la compilación del shader y el costo de cada cuadro quedan fuera del hilo principal, que solo
+     envía el progreso P, el tamaño y la visibilidad. Sin soporte, el mismo motor corre en el hilo principal.
+   - La compilación usa KHR_parallel_shader_compile cuando existe (no bloquea).
+   - La resolución se adapta al costo real por cuadro (revisión cada 10 cuadros, con techo para no oscilar).
+   - Con WebGL por software (SwiftShader, llvmpipe: equipos sin GPU) se parte en resolución baja y se
+     limita a ~30 cps, porque ahí cada píxel lo calcula la CPU.
+   - Se detiene fuera del viewport, con la pestaña oculta y en modo estático.
+   sceneEngine debe ser autocontenido: se serializa con toString() para crear el worker.
    Para sustituirla por material real: dibujar en #gl una secuencia de imágenes o un <video>
    mapeando el progreso P (0–1) a un frame o a currentTime. */
-const hero = $("#inicio"), frame = $("#frame"), caps = [...document.querySelectorAll(".cap")], railB = [...document.querySelectorAll("#rail button")];
-const glc = $("#gl");
-const G = (() => {
+function sceneEngine(canvas, fsrc, post){
+  const clamp = (v,a,b) => Math.min(b, Math.max(a, v)), seg = (p,a,b) => clamp((p-a)/(b-a), 0, 1);
+  const ease = t => t*t*(3-2*t), lerp = (a,b,t) => a + (b-a)*t, ss = (a,b,x) => ease(seg(x,a,b));
+  const raf = typeof requestAnimationFrame === "function" ? f => requestAnimationFrame(f) : f => setTimeout(() => f(performance.now()), 16);
   let gl = null;
-  try { gl = glc.getContext("webgl", {antialias:false, alpha:false, depth:false, powerPreference:"high-performance"}); } catch(e) {}
-  if(!gl) return null;
-  const mk = (type, src) => { const s = gl.createShader(type); gl.shaderSource(s, src); gl.compileShader(s); if(!gl.getShaderParameter(s, gl.COMPILE_STATUS)){ console.warn(gl.getShaderInfoLog(s)); return null; } return s; };
-  const v = mk(gl.VERTEX_SHADER, "attribute vec2 a;void main(){gl_Position=vec4(a,0.,1.);}");
-  const f = mk(gl.FRAGMENT_SHADER, $("#fsrc").textContent);
-  if(!v || !f) return null;
-  const pr = gl.createProgram(); gl.attachShader(pr, v); gl.attachShader(pr, f); gl.linkProgram(pr);
-  if(!gl.getProgramParameter(pr, gl.LINK_STATUS)) return null;
-  gl.useProgram(pr);
-  gl.bindBuffer(gl.ARRAY_BUFFER, gl.createBuffer());
-  gl.bufferData(gl.ARRAY_BUFFER, new Float32Array([-1,-1,3,-1,-1,3]), gl.STATIC_DRAW);
-  const al = gl.getAttribLocation(pr, "a"); gl.enableVertexAttribArray(al); gl.vertexAttribPointer(al, 2, gl.FLOAT, false, 0, 0);
-  const U = {}; ["uR","uT","uCam","uFire","uDawn","uSmoke","uBeam","uWalk","uRaise","uFlash","uTape","uFocus","uTruck","uInv","uMk"].forEach(n => U[n] = gl.getUniformLocation(pr, n));
-  return {gl, U};
-})();
-let GLOK = !!G;
-if(GLOK) $("#scene").style.display = "none"; else glc.style.display = "none";
-glc.addEventListener("webglcontextlost", e => { e.preventDefault(); GLOK = false; glc.style.display = "none"; $("#scene").style.display = ""; apply(P); });
+  try { gl = canvas.getContext("webgl", {antialias:false, alpha:false, depth:false, powerPreference:"high-performance"}); } catch(e) {}
+  if(!gl){ post({t:"fail"}); return null; }
+  let soft = false;
+  try { const di = gl.getExtension("WEBGL_debug_renderer_info"); soft = /swiftshader|llvmpipe|softpipe|software|basic render/i.test(String(gl.getParameter(di ? di.UNMASKED_RENDERER_WEBGL : gl.RENDERER))); } catch(e) {}
+  const sh = (type, src) => { const s = gl.createShader(type); gl.shaderSource(s, src); gl.compileShader(s); return s; };
+  const vs = sh(gl.VERTEX_SHADER, "attribute vec2 a;void main(){gl_Position=vec4(a,0.,1.);}"), fs = sh(gl.FRAGMENT_SHADER, fsrc);
+  const pr = gl.createProgram(); gl.attachShader(pr, vs); gl.attachShader(pr, fs); gl.linkProgram(pr);
+  const par = gl.getExtension("KHR_parallel_shader_compile");
+  const U = {}, STATIC_P = .69;
+  let ready = false, dead = false;
+  let W = 2, H = 2, dpr = 1, mobile = false, portrait = false, P = 0, vis = true, stat = false;
+  /* resolución adaptativa: gQ escala el presupuesto de píxeles; ceil evita volver a un nivel que ya fue lento */
+  const QMIN = soft ? .3 : .42, GAP = soft ? 31 : 0, SLOW = soft ? 40 : 1000/48, FAST = soft ? 36 : 19;
+  let gQ = soft ? .45 : 1, ceil = 1, gW = 2, gH = 2, running = false, fresh = true, lastDraw = 0, acc = 0, n = 0, good = 0;
+  function size(){
+    const maxPix = (mobile ? 3.6e5 : 9.5e5) * gQ * gQ;
+    const s = Math.min(dpr, Math.sqrt(maxPix / (W*H)));
+    gW = Math.max(2, Math.round(W*s)); gH = Math.max(2, Math.round(H*s));
+    if(canvas.width !== gW || canvas.height !== gH){ canvas.width = gW; canvas.height = gH; post({t:"res", w:gW, h:gH, q:+gQ.toFixed(3), soft}); }
+    gl.viewport(0, 0, gW, gH);
+  }
+  /* cámara virtual: [p, foco x, posición en pantalla x, ancho visible, suelo desde abajo] */
+  const CAML = [[0,.02,.66,2.5,.2],[.17,.04,.65,2.25,.2],[.38,-.04,.62,2.3,.22],[.53,-.52,.56,2.2,.22],[.67,-.5,.6,1.7,.2],[.85,-.45,.58,1.42,.19],[1,-.45,.58,1.38,.19]];
+  const CAMP = [[0,0,.5,1.45,.2],[.17,.02,.5,1.35,.2],[.38,0,.5,1.4,.2],[.53,-.78,.5,1.25,.22],[.67,-.6,.5,1.0,.22],[.85,-.5,.5,.85,.22],[1,-.5,.5,.82,.22]];
+  function cam(p, t){
+    const K = portrait ? CAMP : CAML; let i = 0;
+    while(i < K.length-2 && p > K[i+1][0]) i++;
+    const a = K[i], b = K[i+1], u = ease(seg(p, a[0], b[0]));
+    const fx = lerp(a[1],b[1],u), sx = lerp(a[2],b[2],u), ww = lerp(a[3],b[3],u), gy = lerp(a[4],b[4],u);
+    const vh = ww / (gW/gH);
+    const hx = .0016*ww*(Math.sin(t*.63) + .6*Math.sin(t*1.37+2.1)), hy = .0012*ww*(Math.sin(t*.81+.7) + .5*Math.sin(t*1.9));
+    return [fx + (.5-sx)*ww + hx, vh*(.5-gy) + hy, vh];
+  }
+  const TR0 = -3.4, TR1 = -1.2, TRS = .0795, IV0 = -.82, IV1 = -.5;
+  let flashT = -9, prevP = 0;
+  function draw(p, t){
+    const f = 1 - ss(.13,.32,p), d = ss(.16,.4,p);
+    const ta = seg(p,.40,.55), te = 1 - (1-ta)**3, tx = lerp(TR0, TR1, te);
+    const bounce = ta < 1 ? ss(.8,1,ta) : Math.exp(-(p-.55)*40) * Math.cos((p-.55)*90);
+    const wheelA = -((tx-TR0)/TRS)/.385;
+    const wa = seg(p,.555,.67), ix = lerp(IV0, IV1, ease(wa));
+    const amt = Math.min(1, wa*6, (1-wa)*6);
+    for(const th of [.725,.795]) if((prevP-th)*(p-th) < 0) flashT = t;
+    prevP = p;
+    const c = cam(p, t);
+    gl.uniform2f(U.uR, gW, gH); gl.uniform1f(U.uT, t % 1000);
+    gl.uniform3f(U.uCam, c[0], c[1], c[2]);
+    gl.uniform1f(U.uFire, f); gl.uniform1f(U.uDawn, d);
+    gl.uniform1f(U.uSmoke, f + (1-f)*.5*(1-ss(.36,.62,p)));
+    gl.uniform1f(U.uBeam, ta > 0 ? 1 - ss(.56,.61,p) : 0);
+    gl.uniform3f(U.uTruck, tx, bounce, wheelA);
+    gl.uniform3f(U.uInv, ix, seg(p,.548,.566), amt);
+    gl.uniform1f(U.uWalk, ((ix-IV0)/.0755)*3.4);
+    gl.uniform1f(U.uRaise, ss(.675,.715,p));
+    gl.uniform1f(U.uFlash, Math.exp(-(t-flashT)*14));
+    gl.uniform1f(U.uTape, ss(.58,.68,p));
+    gl.uniform3f(U.uMk, ss(.63,.66,p), ss(.66,.69,p), ss(.69,.72,p));
+    gl.uniform1f(U.uFocus, ss(.6,.8,p));
+    gl.drawArrays(gl.TRIANGLES, 0, 3);
+  }
+  function frame(now){
+    if(!running) return;
+    if(!vis || stat || dead){ running = false; return; }
+    raf(frame);
+    const dt = now - lastDraw;
+    if(dt < GAP) return;
+    lastDraw = now;
+    draw(P, now/1000);
+    if(fresh){ fresh = false; return; }
+    acc += dt; n++;
+    if(n >= 10){
+      const avg = acc/n; acc = 0; n = 0;
+      if(avg > SLOW && gQ > QMIN){ ceil = gQ*.92; gQ = Math.max(QMIN, gQ*.75); good = 0; size(); }
+      else if(avg < FAST && gQ < ceil){ if(++good >= 3){ gQ = Math.min(ceil, gQ*1.12); good = 0; size(); } }
+      else good = 0;
+    }
+  }
+  function update(redraw){
+    if(!ready || dead) return;
+    if(stat){ if(redraw){ prevP = STATIC_P; draw(STATIC_P, 14); } return; }
+    if(vis && !running){ running = true; fresh = true; acc = 0; n = 0; raf(frame); }
+  }
+  function link(){
+    if(dead) return;
+    if(!gl.getProgramParameter(pr, gl.LINK_STATUS)){ console.warn(gl.getShaderInfoLog(fs) || gl.getProgramInfoLog(pr)); dead = true; post({t:"fail"}); return; }
+    gl.useProgram(pr);
+    gl.bindBuffer(gl.ARRAY_BUFFER, gl.createBuffer());
+    gl.bufferData(gl.ARRAY_BUFFER, new Float32Array([-1,-1,3,-1,-1,3]), gl.STATIC_DRAW);
+    const al = gl.getAttribLocation(pr, "a"); gl.enableVertexAttribArray(al); gl.vertexAttribPointer(al, 2, gl.FLOAT, false, 0, 0);
+    ["uR","uT","uCam","uFire","uDawn","uSmoke","uBeam","uWalk","uRaise","uFlash","uTape","uFocus","uTruck","uInv","uMk"].forEach(k => U[k] = gl.getUniformLocation(pr, k));
+    ready = true; size(); post({t:"ready", soft}); update(true);
+  }
+  if(par){ const poll = () => { if(!dead) gl.getProgramParameter(pr, par.COMPLETION_STATUS_KHR) ? link() : setTimeout(poll, 50); }; setTimeout(poll, 0); }
+  else setTimeout(link, 0);
+  if(canvas.addEventListener) canvas.addEventListener("webglcontextlost", e => { e.preventDefault(); dead = true; running = false; post({t:"lost"}); });
+  return { msg(m){
+    if(m.t === "size"){ W = m.w; H = m.h; dpr = m.dpr; mobile = m.mobile; portrait = m.portrait; if(ready && !dead) size(); update(true); }
+    else if(m.t === "p"){ P = m.p; update(false); }
+    else if(m.t === "vis"){ vis = m.v; update(false); }
+    else if(m.t === "static"){ stat = m.on; update(true); }
+  }};
+}
 
-let gW = 2, gH = 2, gQ = 1, portrait = false;
-function size(){
+const hero = $("#inicio"), frame = $("#frame"), caps = [...document.querySelectorAll(".cap")], railB = [...document.querySelectorAll("#rail button")];
+const FSRC = $("#fsrc").textContent;
+let glc = $("#gl"), GLOK = true, SC = null, scRetried = false;
+let portrait = false;
+const scLast = {};
+function scSend(m){ scLast[m.t] = m; if(SC) SC(m); }
+function scStart(useWorker){
+  const onMsg = m => { if(m.t === "fail" || m.t === "lost") scFail(m.t); else if(m.t === "res") window.__scene = m; /* diagnóstico: resolución interna actual */ };
+  if(useWorker){
+    try {
+      const off = glc.transferControlToOffscreen();
+      const src = "const sceneEngine=" + sceneEngine.toString() + ";let E=null;onmessage=e=>{const m=e.data;if(m.t==='init')E=sceneEngine(m.canvas,m.fsrc,x=>postMessage(x));else if(E)E.msg(m);};";
+      const url = URL.createObjectURL(new Blob([src], {type:"text/javascript"}));
+      const w = new Worker(url);
+      w.onmessage = e => onMsg(e.data);
+      w.onerror = e => { if(e.preventDefault) e.preventDefault(); scFail("fail"); };
+      w.postMessage({t:"init", canvas:off, fsrc:FSRC}, [off]);
+      SC = m => w.postMessage(m); SC.w = w;
+      setTimeout(() => URL.revokeObjectURL(url), 5000);
+    } catch(e){ SC = null; }
+  }
+  if(!SC){ const E2 = sceneEngine(glc, FSRC, onMsg); if(E2 && GLOK) SC = m => E2.msg(m); }
+  if(SC) for(const k in scLast) SC(scLast[k]);
+}
+function scFail(kind){
+  const w = SC && SC.w; SC = null;
+  if(w) w.terminate();
+  /* p. ej. navegadores con OffscreenCanvas pero sin WebGL en workers: reintentar en el hilo principal con un canvas nuevo */
+  if(w && kind === "fail" && !scRetried){ scRetried = true; const c = glc.cloneNode(false); glc.replaceWith(c); glc = c; scStart(false); return; }
   if(!GLOK) return;
-  const w = frame.clientWidth || innerWidth, h = frame.clientHeight || innerHeight;
-  const maxPix = (innerWidth < 700 ? 3.6e5 : 9.5e5) * gQ * gQ;
-  const s = Math.min(devicePixelRatio || 1, Math.sqrt(maxPix / (w*h)));
-  gW = Math.max(2, Math.round(w*s)); gH = Math.max(2, Math.round(h*s));
-  glc.width = gW; glc.height = gH; G.gl.viewport(0, 0, gW, gH);
+  GLOK = false; glc.style.display = "none"; $("#scene").style.display = ""; buildSVG(); apply(P);
 }
-
-/* cámara virtual: [p, foco x, posición en pantalla x, ancho visible, suelo desde abajo] */
-const CAML = [[0,.02,.66,2.5,.2],[.17,.04,.65,2.25,.2],[.38,-.04,.62,2.3,.22],[.53,-.52,.56,2.2,.22],[.67,-.5,.6,1.7,.2],[.85,-.45,.58,1.42,.19],[1,-.45,.58,1.38,.19]];
-const CAMP = [[0,0,.5,1.45,.2],[.17,.02,.5,1.35,.2],[.38,0,.5,1.4,.2],[.53,-.78,.5,1.25,.22],[.67,-.6,.5,1.0,.22],[.85,-.5,.5,.85,.22],[1,-.5,.5,.82,.22]];
-const ss = (a,b,x) => ease(seg(x,a,b));
-function cam(p, t){
-  const K = portrait ? CAMP : CAML; let i = 0;
-  while(i < K.length-2 && p > K[i+1][0]) i++;
-  const a = K[i], b = K[i+1], u = ease(seg(p, a[0], b[0]));
-  const fx = lerp(a[1],b[1],u), sx = lerp(a[2],b[2],u), ww = lerp(a[3],b[3],u), gy = lerp(a[4],b[4],u);
-  const vh = ww / (gW/gH);
-  const hx = .0016*ww*(Math.sin(t*.63) + .6*Math.sin(t*1.37+2.1)), hy = .0012*ww*(Math.sin(t*.81+.7) + .5*Math.sin(t*1.9));
-  return [fx + (.5-sx)*ww + hx, vh*(.5-gy) + hy, vh];
-}
-
-const TR0 = -3.4, TR1 = -1.2, TRS = .0795, IV0 = -.82, IV1 = -.5;
-let flashT = -9, prevP = 0;
-function render(p, t){
-  const gl = G.gl, U = G.U;
-  const f = 1 - ss(.13,.32,p), d = ss(.16,.4,p);
-  const ta = seg(p,.40,.55), te = 1 - (1-ta)**3, tx = lerp(TR0, TR1, te);
-  const bounce = ta < 1 ? ss(.8,1,ta) : Math.exp(-(p-.55)*40) * Math.cos((p-.55)*90);
-  const wheelA = -((tx-TR0)/TRS)/.385;
-  const wa = seg(p,.555,.67), ix = lerp(IV0, IV1, ease(wa));
-  const amt = Math.min(1, wa*6, (1-wa)*6);
-  for(const th of [.725,.795]) if((prevP-th)*(p-th) < 0) flashT = t;
-  prevP = p;
-  const c = cam(p, t);
-  gl.uniform2f(U.uR, gW, gH); gl.uniform1f(U.uT, t % 1000);
-  gl.uniform3f(U.uCam, c[0], c[1], c[2]);
-  gl.uniform1f(U.uFire, f); gl.uniform1f(U.uDawn, d);
-  gl.uniform1f(U.uSmoke, f + (1-f)*.5*(1-ss(.36,.62,p)));
-  gl.uniform1f(U.uBeam, ta > 0 ? 1 - ss(.56,.61,p) : 0);
-  gl.uniform3f(U.uTruck, tx, bounce, wheelA);
-  gl.uniform3f(U.uInv, ix, seg(p,.548,.566), amt);
-  gl.uniform1f(U.uWalk, ((ix-IV0)/.0755)*3.4);
-  gl.uniform1f(U.uRaise, ss(.675,.715,p));
-  gl.uniform1f(U.uFlash, Math.exp(-(t-flashT)*14));
-  gl.uniform1f(U.uTape, ss(.58,.68,p));
-  gl.uniform3f(U.uMk, ss(.63,.66,p), ss(.66,.69,p), ss(.69,.72,p));
-  gl.uniform1f(U.uFocus, ss(.6,.8,p));
-  gl.drawArrays(gl.TRIANGLES, 0, 3);
-}
+$("#scene").style.display = "none";
 
 /* ============ escena SVG de respaldo (sin WebGL) ============ */
 let seed = 82;
 const rnd = () => (seed = seed*16807 % 2147483647) / 2147483647;
 const add = (parent, tag, attrs) => { const el = document.createElementNS(NS, tag); for(const k in attrs) el.setAttribute(k, attrs[k]); parent.appendChild(el); return el; };
 const mk = [];
-if(!GLOK){
+function buildSVG(){
+  if(mk.length) return;
   const stars = $("#stars");
   for(let i=0;i<90;i++) add(stars,"circle",{cx:(rnd()*1600).toFixed(0), cy:(rnd()*430).toFixed(0), r:(rnd()*1.6+.4).toFixed(1), opacity:(rnd()*.6+.3).toFixed(2)});
   const trees = $("#trees");
@@ -1516,6 +1616,8 @@ function applySVG(p){
 }
 
 /* ============ capas de texto y transiciones ============ */
+const railEl = $("#rail"), skipEl = $(".skipstory");
+let railCur = -1;
 const WIN = [[-1,0,.12,.18],[.22,.27,.36,.41],[.44,.49,.64,.69],[.74,.79,.89,.94]];
 function apply(p){
   if(!GLOK) applySVG(p);
@@ -1532,57 +1634,68 @@ function apply(p){
     c.style.opacity = o; c.style.transform = `translateY(${(1-o)*22}px)`; c.style.visibility = o<.01?"hidden":"visible";
     if(o>bv){bv=o;best=k}
   });
-  railB.forEach((b,k) => b.setAttribute("aria-current", k===best ? "step" : "false"));
-  const chrome = 1-seg(p,.86,.9); $("#rail").style.opacity = chrome; $(".skipstory").style.opacity = chrome;
-  L.bar.style.width = (p*100)+"%";
+  if(best !== railCur){ railCur = best; railB.forEach((b,k) => b.setAttribute("aria-current", k===best ? "step" : "false")); }
+  const chrome = 1-seg(p,.86,.9); railEl.style.opacity = chrome; skipEl.style.opacity = chrome;
+  L.bar.style.transform = `scaleX(${p})`;
 }
 
-let P = 0, running = false, inView = true, isStatic = false, last = performance.now(), acc = 0, frames = 0;
+let P = 0, inView = true, isStatic = false, animating = false, lastT = 0, heroTop = 0, heroTotal = 1;
 const STATIC_P = .69;
-function progress(){ const total = hero.offsetHeight - innerHeight; return total>0 ? clamp((scrollY - hero.offsetTop)/total, 0, 1) : 0; }
-function loop(now){
-  if(!running) return;
-  requestAnimationFrame(loop);
-  const dt = Math.min(.05, (now-last)/1000); last = now;
-  const target = progress();
-  if(Math.abs(target-P) > 1e-5){ P += (target-P)*(1-Math.exp(-dt*6.5)); if(Math.abs(target-P) < 1e-4) P = target; apply(P); navState(); }
-  if(GLOK && inView){
-    render(P, now/1000);
-    acc += dt; frames++;
-    if(frames === 45){ if(frames/acc < 42 && gQ > .5){ gQ *= .84; size(); } frames = 0; acc = 0; }
-  }
-}
-const heroObs = new IntersectionObserver(es => { inView = es[0].isIntersecting; html.classList.toggle("paused", !inView); }, {threshold:0});
+/* medidas del hero en caché: leerlas en cada cuadro tras escribir estilos forzaba un reflow */
+function measureHero(){ heroTop = hero.offsetTop; heroTotal = hero.offsetHeight - innerHeight; }
+function progress(){ return heroTotal > 0 ? clamp((scrollY - heroTop)/heroTotal, 0, 1) : 0; }
+function sendSize(){ scSend({t:"size", w: frame.clientWidth || innerWidth, h: frame.clientHeight || innerHeight, dpr: devicePixelRatio || 1, mobile: innerWidth < 700, portrait}); }
+function sendVis(){ scSend({t:"vis", v: inView && !document.hidden}); }
+const heroObs = new IntersectionObserver(es => { inView = es[0].isIntersecting; html.classList.toggle("paused", !inView); sendVis(); }, {threshold:0});
 heroObs.observe(hero);
+document.addEventListener("visibilitychange", sendVis);
+
+/* Un único bucle de rAF para el DOM, activo solo mientras hay scroll o el progreso P converge.
+   Primero se leen todas las medidas y luego se escribe, para no forzar layouts síncronos. */
+let ticking = false, lastY = -1;
+function schedule(){ if(!ticking){ ticking = true; requestAnimationFrame(tick); } }
+function tick(now){
+  ticking = false;
+  const y = scrollY, moved = y !== lastY; lastY = y;
+  const nv = moved ? readNav() : undefined, tl = moved ? readTl(false) : null;
+  let anim = false;
+  if(!isStatic){
+    const target = progress();
+    if(Math.abs(target-P) > 1e-5){
+      const dt = animating ? Math.min(.05, (now-lastT)/1000) : 1/60;
+      P += (target-P)*(1-Math.exp(-dt*6.5)); if(Math.abs(target-P) < 1e-4) P = target;
+      apply(P); scSend({t:"p", p:P}); anim = true;
+    }
+  }
+  animating = anim; lastT = now;
+  navSolid(); if(nv !== undefined) writeNav(nv); if(tl) writeTl(tl);
+  if(anim) schedule();
+}
 
 function setStatic(on){
   isStatic = on; html.classList.toggle("static", on);
-  size();
+  measureHero(); sendSize(); scSend({t:"static", on});
   if(on){
-    running = false; P = STATIC_P; apply(P);
+    P = STATIC_P; apply(P);
     frame.style.transform = "none"; frame.style.boxShadow = "none"; L.paperbg.style.opacity = 0; L.vf.style.opacity = 0; L.flash.style.opacity = 0;
     caps.forEach(c => { c.style.opacity=""; c.style.transform=""; c.style.visibility=""; });
     document.querySelectorAll(".rv").forEach(el => el.classList.add("in"));
-    if(GLOK){ prevP = STATIC_P; render(STATIC_P, 14); }
   } else {
-    P = progress(); prevP = P; apply(P);
-    if(!running){ running = true; last = performance.now(); requestAnimationFrame(loop); }
+    P = progress(); apply(P); scSend({t:"p", p:P});
   }
 }
 
 /* ============ navegación ============ */
-const nav = $("#nav"), links = [...document.querySelectorAll("#links a")];
-function navState(){
-  nav.classList.toggle("solid", (!isStatic && P > .86) || scrollY > hero.offsetTop + hero.offsetHeight - innerHeight*1.05 || isStatic && scrollY > 40);
-  let cur = null;
-  for(const a of links){ const s = document.querySelector(a.getAttribute("href")); if(s && s.getBoundingClientRect().top < innerHeight*.4) cur = a; }
-  links.forEach(a => a.setAttribute("aria-current", a===cur));
-}
-let navTick = false;
-addEventListener("scroll", () => { if(!navTick){ navTick = true; requestAnimationFrame(() => { navTick = false; navState(); tlProgress(); }); } }, {passive:true});
+const nav = $("#nav"), links = [...document.querySelectorAll("#links a")], secs = links.map(a => document.querySelector(a.getAttribute("href")));
+let navCur = null;
+function navSolid(){ nav.classList.toggle("solid", (!isStatic && P > .86) || scrollY > heroTop + heroTotal - innerHeight*.05 || isStatic && scrollY > 40); }
+function readNav(){ let cur = null; const lim = innerHeight*.4; secs.forEach((s,i) => { if(s && s.getBoundingClientRect().top < lim) cur = links[i]; }); return cur; }
+function writeNav(cur){ if(cur === navCur) return; navCur = cur; links.forEach(a => a.setAttribute("aria-current", a===cur)); }
+function navState(){ navSolid(); writeNav(readNav()); }
+addEventListener("scroll", schedule, {passive:true});
 $("#menuBtn").addEventListener("click", e => { const o = e.currentTarget.getAttribute("aria-expanded") !== "true"; e.currentTarget.setAttribute("aria-expanded", o); $("#links").classList.toggle("open", o); });
 links.forEach(a => a.addEventListener("click", () => { $("#links").classList.remove("open"); $("#menuBtn").setAttribute("aria-expanded","false"); }));
-railB.forEach(b => b.addEventListener("click", () => { const total = hero.offsetHeight - innerHeight; scrollTo({top: hero.offsetTop + total*(+b.dataset.p), behavior:"smooth"}); }));
+railB.forEach(b => b.addEventListener("click", () => { measureHero(); scrollTo({top: heroTop + heroTotal*(+b.dataset.p), behavior:"smooth"}); }));
 
 /* ============ aparición progresiva ============ */
 const reduce = matchMedia("(prefers-reduced-motion: reduce)").matches;
@@ -1610,13 +1723,16 @@ function countUp(){
 
 /* ============ arranque ============ */
 function measure(){
-  portrait = innerWidth/innerHeight < .85; size();
-  if(isStatic){ apply(STATIC_P); if(GLOK) render(STATIC_P, 14); } else apply(P);
+  portrait = innerWidth/innerHeight < .85; measureHero(); sendSize();
+  apply(isStatic ? STATIC_P : P); schedule();
 }
 addEventListener("resize", measure);
+if(typeof ResizeObserver === "function") new ResizeObserver(() => { measureHero(); sendSize(); schedule(); }).observe(hero);
 measure();
 const lowPower = (navigator.connection && navigator.connection.saveData) || (navigator.hardwareConcurrency && navigator.hardwareConcurrency <= 2);
 setStatic(reduce || !!lowPower);
+sendVis();
+scStart(typeof glc.transferControlToOffscreen === "function" && typeof Worker === "function" && typeof OffscreenCanvas === "function");
 if(!isStatic && !reduce){
   document.querySelectorAll("[data-rv]").forEach(el => { if(el.getBoundingClientRect().top > innerHeight){ el.classList.add("rv"); revObs.observe(el); } });
 }
@@ -1628,6 +1744,6 @@ if(cifras && !isStatic && !reduce){
 window.__booted = true;
 navState(); tlProgress();
 }
-</script>
+</script></script>
 </body>
 </html>
