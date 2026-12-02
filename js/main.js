@@ -231,6 +231,7 @@ function setLang(l, save){
   document.title = U("title");
   const md = document.querySelector('meta[name="description"]'); if(md) md.setAttribute("content", U("desc"));
   document.querySelectorAll(".lang button").forEach(b => b.setAttribute("aria-pressed", b.dataset.l === LANG));
+  document.dispatchEvent(new CustomEvent("site:languagechange", {detail:{language: LANG}}));
   renderTimeline(); renderCerts(); renderEvents(); renderBoard();
   if(booted) tlProgress();
 }

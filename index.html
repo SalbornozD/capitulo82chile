@@ -15,7 +15,8 @@
 <link rel="preload" as="image" href="img/emblema-cap82-320.webp" imagesrcset="img/emblema-cap82-160.webp 160w, img/emblema-cap82-256.webp 256w, img/emblema-cap82-320.webp 320w" imagesizes="(max-width:388px) 132px, (max-width:617px) 34vw, 210px" type="image/webp">
 <link rel="preload" href="fonts/manrope-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="css/styles.css?v=20261201">
+<link rel="stylesheet" href="css/styles.css?v=20261202">
+<script src="js/analytics.js?v=20261202" defer></script>
 </head>
 <body>
 <div class="loader" id="loader" aria-hidden="true"><img src="img/emblema-cap82-320.webp" srcset="img/emblema-cap82-160.webp 160w, img/emblema-cap82-256.webp 256w, img/emblema-cap82-320.webp 320w" sizes="(max-width:388px) 132px, (max-width:617px) 34vw, 210px" alt="" width="200" height="200" fetchpriority="high"><span class="lbar"><i></i></span></div>
@@ -316,10 +317,45 @@
       <p class="credit" data-i="ft3">Sitio creado por <a href="https://www.linkedin.com/in/salbornozdiaz/" target="_blank" rel="noopener">Sebastián Albornoz Díaz</a></p>
     </div>
     <nav aria-label="Pie de página">
-      <a href="#nosotros" data-i="n0">Nosotros</a><a href="#historia" data-i="n1">Historia</a><a href="#formacion" data-i="n2">Formación</a><a href="#actividades" data-i="n3">Conferencias</a><a href="#directiva" data-i="n4">Junta Directiva</a><a href="#contacto" data-i="n5">Comunidad</a>
+      <a href="#nosotros" data-i="n0">Nosotros</a><a href="#historia" data-i="n1">Historia</a><a href="#formacion" data-i="n2">Formación</a><a href="#actividades" data-i="n3">Conferencias</a><a href="#directiva" data-i="n4">Junta Directiva</a><a href="#contacto" data-i="n5">Comunidad</a><button class="privacy-link" type="button" data-analytics-open data-analytics-i="privacyLink">Privacidad y cookies</button>
     </nav>
   </div>
 </footer>
+
+<aside class="consent" id="analyticsConsent" aria-labelledby="consentTitle" aria-describedby="consentText" hidden>
+  <div class="consent-copy">
+    <p class="consent-kicker" data-analytics-i="consentKicker">Privacidad</p>
+    <h2 id="consentTitle" data-analytics-i="consentTitle">Tus decisiones sobre analítica</h2>
+    <p id="consentText" data-analytics-i="consentText">Usamos Google Analytics 4 únicamente para medir el uso general del sitio. No se cargará hasta que lo aceptes. Cloudflare Web Analytics continúa funcionando sin cookies.</p>
+    <button class="consent-more" type="button" data-analytics-open data-analytics-i="consentMore">Leer la política de privacidad</button>
+  </div>
+  <div class="consent-actions">
+    <button class="consent-secondary" type="button" data-analytics-reject data-analytics-i="reject">Rechazar</button>
+    <button class="consent-primary" type="button" data-analytics-accept data-analytics-i="accept">Aceptar analítica</button>
+  </div>
+</aside>
+
+<dialog class="privacy-dialog" id="privacyDialog" aria-labelledby="privacyTitle">
+  <div class="privacy-dialog-head">
+    <h2 id="privacyTitle" data-analytics-i="privacyTitle">Política de privacidad y cookies</h2>
+    <button class="privacy-close" type="button" data-analytics-close aria-label="Cerrar">×</button>
+  </div>
+  <div class="privacy-dialog-content">
+    <p data-analytics-i="privacyIntro">Esta política explica cómo capitulo82chile.cl utiliza analítica web.</p>
+    <h3 data-analytics-i="privacyDataTitle">Datos y finalidad</h3>
+    <p data-analytics-i="privacyDataText">Con tu aceptación, Google Analytics 4 mide de forma agregada páginas vistas, interacción básica, tipo de dispositivo, navegador y procedencia aproximada. Lo usamos para entender el rendimiento y mejorar el sitio. No enviamos nombres, correos, identificadores de miembros, formularios ni otros datos de identificación personal.</p>
+    <h3 data-analytics-i="privacyCookiesTitle">Cookies y proveedores</h3>
+    <p data-analytics-i="privacyCookiesText">GA4 puede crear cookies analíticas de primera parte, como _ga, solo después de tu aceptación. Google actúa como proveedor de analítica. Cloudflare Web Analytics se mantiene para métricas sin cookies. Las funciones publicitarias, la personalización de anuncios y Google Signals están desactivadas.</p>
+    <h3 data-analytics-i="privacyChoiceTitle">Tu elección</h3>
+    <p data-analytics-i="privacyChoiceText">Puedes aceptar o rechazar la analítica. Puedes revocar una aceptación en cualquier momento: se deniega el almacenamiento analítico y se eliminan, cuando el navegador lo permite, las cookies de GA4 de este sitio. Guardamos tu elección localmente para no volver a preguntar en cada visita.</p>
+    <p class="privacy-note" data-analytics-i="privacyNote">No uses campos de contacto para enviar información sensible. Para consultas sobre privacidad, escribe a presidente@capitulo82chile.cl.</p>
+  </div>
+  <div class="privacy-dialog-actions">
+    <button class="consent-secondary" type="button" data-analytics-reject data-analytics-i="reject">Rechazar</button>
+    <button class="consent-primary" type="button" data-analytics-accept data-analytics-i="accept">Aceptar analítica</button>
+    <button class="consent-secondary" type="button" data-analytics-revoke data-analytics-i="revoke">Revocar consentimiento</button>
+  </div>
+</dialog>
 
 <script type="x-shader/x-fragment" id="fsrc">
 precision highp float;
@@ -780,6 +816,6 @@ void main(){
   gl_FragColor=vec4(clamp(col,0.,1.),1.);
 }
 </script>
-<script src="js/main.js?v=20261201"></script>
+<script src="js/main.js?v=20261202"></script>
 </body>
 </html>
