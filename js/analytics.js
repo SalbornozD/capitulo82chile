@@ -50,6 +50,8 @@
   let libraryRequested = false;
   let libraryLoaded = false;
   let analyticsAllowed = false;
+  let initialized = false;
+  let configured = false;
 
   function language() { return document.documentElement.lang.startsWith("en") ? "en" : "es"; }
   function updateCopy() {
@@ -105,12 +107,15 @@
   }
   function configureAnalytics() {
     if (!analyticsAllowed) return;
-    gtag("config", MEASUREMENT_ID, {
-      send_page_view: false,
-      allow_google_signals: false,
-      allow_ad_personalization_signals: false,
-      restricted_data_processing: true
-    });
+    if (!configured) {
+      configured = true;
+      gtag("config", MEASUREMENT_ID, {
+        send_page_view: false,
+        allow_google_signals: false,
+        allow_ad_personalization_signals: false,
+        restricted_data_processing: true
+      });
+    }
     sendSinglePageView();
   }
   function loadAnalytics() {
@@ -119,14 +124,20 @@
       return;
     }
     libraryRequested = true;
+    if (!initialized) {
+      initialized = true;
+      gtag("set", "send_page_view", false);
+      gtag("js", new Date());
+    }
+    configureAnalytics();
     const existing = document.getElementById(ANALYTICS_SCRIPT_ID);
     if (existing) { libraryLoaded = true; configureAnalytics(); return; }
     const script = document.createElement("script");
     script.id = ANALYTICS_SCRIPT_ID;
     script.async = true;
     script.src = "https://www.googletagmanager.com/gtag/js?id=" + encodeURIComponent(MEASUREMENT_ID);
-    script.addEventListener("load", () => { libraryLoaded = true; configureAnalytics(); }, {once: true});
-    script.addEventListener("error", () => { libraryRequested = false; }, {once: true});
+    script.addEventListener("load", () => { libraryLoaded = true; }, {once: true});
+    script.addEventListener("error", () => { libraryRequested = false; script.remove(); }, {once: true});
     document.head.appendChild(script);
   }
   function accept() {
