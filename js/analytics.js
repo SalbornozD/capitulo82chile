@@ -74,6 +74,7 @@
   }
   function gtag() { window.dataLayer.push(arguments); }
   function setDisabled(disabled) { window["ga-disable-" + MEASUREMENT_ID] = disabled; }
+  /* Sin query ni hash: GA4 nunca recibe ?miembro= (credenciales QR) ni otros parámetros, aunque js/member.js no se haya ejecutado. */
   function sanitizePageLocation() { return location.origin + location.pathname; }
 
   function deleteAnalyticsCookies() {
@@ -110,6 +111,7 @@
     if (!configured) {
       configured = true;
       gtag("config", MEASUREMENT_ID, {
+        page_location: sanitizePageLocation(),
         send_page_view: false,
         allow_google_signals: false,
         allow_ad_personalization_signals: false,
@@ -127,6 +129,8 @@
     if (!initialized) {
       initialized = true;
       gtag("set", "send_page_view", false);
+      /* Valor global: lo heredan también los eventos automáticos (user_engagement, medición mejorada, etc.). */
+      gtag("set", {page_location: sanitizePageLocation()});
       gtag("js", new Date());
     }
     configureAnalytics();

@@ -410,6 +410,41 @@ footer p{font-size:13px;margin:.4em 0}
 .privacy-dialog{width:min(720px,calc(100vw - 32px));max-height:min(760px,calc(100svh - 32px));overflow:auto;padding:0;background:var(--paper);color:var(--ink);border:0;box-shadow:0 24px 72px rgba(0,0,0,.55)}.privacy-dialog::backdrop{background:rgba(3,5,10,.78)}.privacy-dialog-head{display:flex;justify-content:space-between;gap:20px;align-items:start;padding:26px 28px 18px;border-bottom:1px solid #c4bcaf}.privacy-dialog-head h2{font-size:clamp(26px,4vw,36px)}.privacy-close{flex:none;width:40px;height:40px;background:transparent;border:1px solid #9a9286;color:var(--ink);font-size:28px;line-height:1;cursor:pointer}.privacy-dialog-content{padding:24px 28px 10px}.privacy-dialog-content h3{font-family:var(--text);font-size:16px;letter-spacing:0;margin:24px 0 7px}.privacy-dialog-content p{max-width:64ch;color:#3b3d42;text-align:left}.privacy-note{font-size:14px}.privacy-dialog-actions{padding:18px 28px 28px;border-top:1px solid #c4bcaf}.privacy-dialog .consent-secondary{border-color:#777166;color:var(--ink)}
 @media(max-width:700px){.consent{align-items:stretch;flex-direction:column;gap:16px}.consent-actions{width:100%}.consent-actions button{flex:1}.privacy-dialog-head,.privacy-dialog-content,.privacy-dialog-actions{padding-inline:20px}.privacy-dialog-actions .consent-secondary,.privacy-dialog-actions .consent-primary{flex:1}}
 
+/* validación de miembros: reutiliza .cta (botón de portada), .privacy-dialog (modal), .consent-primary y .lbar */
+.cap-actions{position:relative;z-index:1;margin:6px 0 18px} /* en modo estático .caps no está posicionado y #paperbg quedaría encima */
+button.cta{border:0;font:600 16px var(--text);cursor:pointer}
+.member-dialog :focus-visible{outline-color:#c0400f}
+.member-form{margin-top:18px}
+.member-form label{display:block;font-weight:600;font-size:15px;margin-bottom:8px;color:var(--ink)}
+.member-field{display:flex;gap:10px}
+.member-field input{flex:1;min-height:48px;padding:10px 14px;background:#fbf8f2;color:var(--ink);border:1px solid #777166;border-radius:0;font:16px var(--text)}
+.member-field input:hover{border-color:var(--ink)}
+.member-field input[aria-invalid=true]{border-color:#ad3a0d;box-shadow:inset 0 0 0 1px #ad3a0d}
+.member-field .consent-primary{flex:none;min-height:48px;padding-inline:22px}
+.consent-primary[aria-disabled=true]{opacity:.55;cursor:not-allowed}
+.member-dialog .member-hint{font-size:14px;color:#5a5c61;margin:8px 0 0}
+.member-out{margin-top:20px}
+.member-status{display:flex;align-items:center;gap:12px}
+.member-status .lbar{width:72px;background:#cfc7ba;animation:none}
+.member-status .lbar[hidden]{display:none}
+.member-dialog .member-status p{margin:0;font-size:14px;font-weight:600;color:#3b3d42}
+.member-dialog .member-error{margin:10px 0 0;padding:12px 14px;border-left:3px solid #ad3a0d;background:rgba(255,90,31,.08);color:#7a2a08;font-size:15px}
+.member-dialog .member-error:empty{margin:0;padding:0;border:0}
+.member-results{list-style:none;margin:10px 0 0;padding:0}
+.member-item{padding:14px 0;border-top:1px solid #c4bcaf}
+.member-item:last-child{border-bottom:1px solid #c4bcaf}
+.member-dialog .member-name{font-family:var(--disp);font-weight:700;font-size:20px;letter-spacing:-.02em;line-height:1.25;color:var(--ink);margin:0 0 8px;overflow-wrap:anywhere}
+.member-data{display:flex;flex-wrap:wrap;gap:8px 28px;margin:0}
+.member-data div{display:flex;align-items:center;gap:8px}
+.member-data dt{font-size:13px;color:#5a5c61}
+.member-data dd{margin:0;font-weight:600;font-variant-numeric:tabular-nums;overflow-wrap:anywhere}
+.member-state{display:inline-flex;align-items:center;gap:7px;padding:2px 10px;border:1px solid currentColor;font-size:14px;line-height:1.5}
+.member-state::before{content:"";width:8px;height:8px;border-radius:50%;background:currentColor;flex:none}
+.member-state-ok{color:#1f6b3a;background:rgba(31,107,58,.07)}
+.member-state-off{color:#ad3a0d;background:rgba(255,90,31,.07)}
+.member-state-other{color:#45474c}
+@media(max-width:480px){.member-field{flex-direction:column}.member-field .consent-primary{width:100%}.member-data{flex-direction:column;gap:6px}}
+
 /* aparición progresiva */
 .rv{opacity:0;transform:translateY(28px)}
 .rv.in{opacity:1;transform:none;transition:opacity .9s ease,transform .9s cubic-bezier(.2,.7,.2,1)}
