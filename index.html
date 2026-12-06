@@ -15,8 +15,8 @@
 <link rel="preload" as="image" href="img/emblema-cap82-320.webp" imagesrcset="img/emblema-cap82-160.webp 160w, img/emblema-cap82-256.webp 256w, img/emblema-cap82-320.webp 320w" imagesizes="(max-width:388px) 132px, (max-width:617px) 34vw, 210px" type="image/webp">
 <link rel="preload" href="fonts/manrope-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="css/styles.css?v=20261202">
-<script src="js/analytics.js?v=20261202-2" defer></script>
+<link rel="stylesheet" href="css/styles.css?v=20261206">
+<script src="js/analytics.js?v=20261206" defer></script>
 </head>
 <body>
 <div class="loader" id="loader" aria-hidden="true"><img src="img/emblema-cap82-320.webp" srcset="img/emblema-cap82-160.webp 160w, img/emblema-cap82-256.webp 256w, img/emblema-cap82-320.webp 320w" sizes="(max-width:388px) 132px, (max-width:617px) 34vw, 210px" alt="" width="200" height="200" fetchpriority="high"><span class="lbar"><i></i></span></div>
@@ -159,6 +159,7 @@
       <div class="cap">
         <h1 data-i="h1">Donde termina el fuego, comienza la investigación.</h1>
         <p data-i="c1p">Investigadores de origen y causa de incendios en Chile, parte de la International Association of Arson Investigators.</p>
+        <div class="cap-actions"><button class="cta member-open" type="button" data-member-open aria-haspopup="dialog" aria-controls="memberDialog"><span data-i="vmb">Validar miembro</span><span aria-hidden="true">→</span></button></div>
         <span class="hint" data-i="hint">Desliza para seguir la escena</span>
       </div>
       <div class="cap">
@@ -354,6 +355,30 @@
     <button class="consent-secondary" type="button" data-analytics-reject data-analytics-i="reject">Rechazar</button>
     <button class="consent-primary" type="button" data-analytics-accept data-analytics-i="accept">Aceptar analítica</button>
     <button class="consent-secondary" type="button" data-analytics-revoke data-analytics-i="revoke">Revocar consentimiento</button>
+  </div>
+</dialog>
+
+<dialog class="privacy-dialog member-dialog" id="memberDialog" aria-labelledby="memberTitle" aria-describedby="memberIntro">
+  <div class="privacy-dialog-head">
+    <h2 id="memberTitle" data-member-i="title">Validar miembro</h2>
+    <button class="privacy-close" type="button" data-member-close aria-label="Cerrar">×</button>
+  </div>
+  <div class="privacy-dialog-content">
+    <p id="memberIntro" data-member-i="intro">Consulta si una persona es miembro del Capítulo 82 Chile. Ingresa el nombre o el número de miembro.</p>
+    <form class="member-form" id="memberForm" role="search" novalidate>
+      <label for="memberQuery" data-member-i="label">Nombre o número de miembro</label>
+      <div class="member-field">
+        <input id="memberQuery" name="consulta" type="text" enterkeyhint="search" autocomplete="off" autocapitalize="words" spellcheck="false" maxlength="200" aria-describedby="memberHint memberError">
+        <button class="consent-primary" id="memberSubmit" type="submit" aria-disabled="false" data-member-i="submit">Consultar</button>
+      </div>
+      <p class="member-hint" id="memberHint" data-member-i="hint">Nombre (al menos 4 letras) o número de miembro (solo dígitos, hasta 30). Por ejemplo: Juan Pérez o 123456.</p>
+    </form>
+    <div class="member-out">
+      <div class="member-status"><span class="lbar" id="memberLoading" aria-hidden="true" hidden><i></i></span><p id="memberStatus" role="status"></p></div>
+      <p class="member-error" id="memberError" role="alert"></p>
+      <ul class="member-results" id="memberResults" aria-busy="false"></ul>
+    </div>
+    <p class="privacy-note" data-member-i="note">La información se entrega solo para verificar la membresía.</p>
   </div>
 </dialog>
 
@@ -816,6 +841,7 @@ void main(){
   gl_FragColor=vec4(clamp(col,0.,1.),1.);
 }
 </script>
-<script src="js/main.js?v=20261202"></script>
+<script src="js/main.js?v=20261206"></script>
+<script src="js/member.js?v=20261206"></script>
 </body>
 </html>
