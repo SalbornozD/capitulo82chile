@@ -59,12 +59,12 @@ const CONTENT = {
     {n:"José Ordenes Mieres", r:"Segundo Vicepresidente", mail:"segundovicepresidente@capitulo82chile.cl", img:"jose-ordenes"},
     {n:"Cristian Rojas Pinto", r:"Presidente Pasado", mail:"presidentepasado@capitulo82chile.cl", img:"cristian-rojas"},
     {n:"Mauricio Pinochet Salgado", r:"Tesorero", mail:"tesoreria@capitulo82chile.cl", img:"mauricio-pinochet"},
+    {n:"Patricio Eriza Acuña", r:"Secretario", mail:"secretaria@capitulo82chile.cl", img:"patricio-eriza"},
     {n:"Cristian Chereau Morales", r:"Director", img:"cristian-chereau"},
     {n:"Alfredo Tobon Salas", r:"Director", img:"alfredo-tobon"},
     {n:"Paulina Müller Ugarte", r:"Directora", img:"paulina-muller"},
     {n:"Juan Pasmiño Toledo", r:"Director", img:"juan-pasmino"},
     {n:"Jorge Miranda Nuñez", r:"Director", img:"jorge-miranda"},
-    {n:"Secretaria/o", r:"Cargo actualmente vacante", mail:"secretaria@capitulo82chile.cl", vac:true}
   ],
   presidents: [
     {y:"2020", n:"Cristian Chereau Morales", note:"Desde la fundación, por tres meses"},
@@ -82,7 +82,7 @@ const CONTENT = {
     {n:"Leonardo Mello Melo", r:"Segundo Vicepresidente"},
     {n:"Carlos Molina Lisboa", r:"Secretario"},
     {n:"Christian Arellano Vega", r:"Tesorero"},
-    {n:"Arturo Oelckers Valenzuela", r:"Director"},
+    {n:"Arturo Oelckers Sepúlveda", r:"Director"},
     {n:"Pablo Portilla Alarcón", r:"Director"},
     {n:"Cristian Rojas Pinto", r:"Director"},
     {n:"Ricardo Soto Salinas", r:"Director"},
